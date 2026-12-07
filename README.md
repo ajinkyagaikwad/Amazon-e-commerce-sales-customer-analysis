@@ -1,6 +1,8 @@
 # Amazon-e-commerce-sales-customer-analysis
 conducted data accuracy, data validation, feature engineering using SQL
 
+Datasets- https://docs.google.com/spreadsheets/d/1NkMMkUWgWA0WXuta4JqLxyrBT4Y2tWId/edit?usp=sharing&ouid=106911685940664632928&rtpof=true&sd=true
+
 •	Designed a 6-table relational database and wrote 19 SQL queries on 99K+ orders from 96K customers (R$16M revenue) using joins, CTEs, temp tables and window functions (RANK, LAG, running SUM).
 
 
